@@ -1,0 +1,39 @@
+2026-12-23 19:45:33,943 | INFO | ============================================================
+2026-12-23 19:45:33,943 | INFO | SUPPLY CHAIN ANALYTICS AND OPTIMIZATION
+2026-12-23 19:45:33,943 | INFO | AUTOMATED ANALYTICS PIPELINE
+2026-12-23 19:45:33,943 | INFO | ============================================================
+2026-12-23 19:45:33,943 | INFO | Checking required pipeline files
+2026-12-23 19:45:33,943 | INFO | All required files are available
+2026-12-23 19:45:33,943 | INFO | ------------------------------------------------------------
+2026-12-23 19:45:33,949 | INFO | Starting: Exploratory Data Analysis
+2026-12-23 19:45:53,865 | INFO | Completed: Exploratory Data Analysis | Execution time: 19.92 seconds
+2026-12-23 19:45:53,865 | INFO | ------------------------------------------------------------
+2026-12-23 19:45:53,865 | INFO | Starting: KPI Analysis
+2026-12-23 19:45:56,973 | INFO | Completed: KPI Analysis | Execution time: 3.11 seconds
+2026-12-23 19:45:56,973 | INFO | ------------------------------------------------------------
+2026-12-23 19:45:56,973 | INFO | Starting: Demand Forecasting
+2026-12-23 19:46:06,430 | INFO | Completed: Demand Forecasting | Execution time: 9.46 seconds
+2026-12-23 19:46:06,432 | INFO | ------------------------------------------------------------
+2026-12-23 19:46:06,432 | INFO | Starting: Inventory Optimization
+2026-12-23 19:46:10,245 | INFO | Completed: Inventory Optimization | Execution time: 3.81 seconds
+2026-12-23 19:46:10,245 | INFO | ------------------------------------------------------------
+2026-12-23 19:46:10,245 | INFO | Validating generated reports
+2026-12-23 19:46:10,245 | INFO | Report verified: executive_kpis.csv
+2026-12-23 19:46:10,245 | INFO | Report verified: monthly_performance.csv
+2026-12-23 19:46:10,245 | INFO | Report verified: shipping_performance.csv
+2026-12-23 19:46:10,245 | INFO | Report verified: category_performance.csv
+2026-12-23 19:46:10,247 | INFO | Report verified: demand_forecast.csv
+2026-12-23 19:46:10,247 | INFO | Report verified: forecast_model_metrics.csv
+2026-12-23 19:46:10,247 | INFO | Report verified: inventory_optimization.csv
+2026-12-23 19:46:10,247 | INFO | Report verified: abc_analysis.csv
+2026-12-23 19:46:10,247 | INFO | All expected report files are available
+2026-12-23 19:46:10,247 | INFO | ------------------------------------------------------------
+2026-12-23 19:46:10,247 | INFO | Starting automated tests
+2026-12-23 19:46:11,864 | INFO | All automated tests passed
+2026-12-23 19:46:11,864 | INFO | Testing execution time: 1.62 seconds
+2026-12-23 19:46:11,864 | INFO | ============================================================
+2026-12-23 19:46:11,864 | INFO | PIPELINE COMPLETED SUCCESSFULLY
+2026-12-23 19:46:11,864 | INFO | Total execution time: 37.92 seconds
+2026-12-23 19:46:11,864 | INFO | Reports directory: C:\Users\DELL\Desktop\supply chain\supply-chain-analytics\reports
+2026-12-23 19:46:11,864 | INFO | All reports are ready for dashboards
+2026-12-23 19:46:11,864 | INFO | ============================================================
