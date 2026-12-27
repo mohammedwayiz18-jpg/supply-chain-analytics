@@ -267,3 +267,13 @@ GitHub: https://github.com/mohammedwayiz18-jpg
 
 ⭐ If you find this project useful, consider
 giving the repository a star.
+
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wayiz-supply-chain-analytics.streamlit.app)
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics)
+
+## Live Project Demo
+
+Explore the interactive Supply Chain Analytics and Optimization dashboard:
+
+https://wayiz-supply-chain-analytics.streamlit.app
