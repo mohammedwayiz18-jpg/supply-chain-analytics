@@ -11,3 +11,40 @@ __pycache__/
 data/raw/
 data/processed/
 .streamlit/secrets.toml
+# Virtual environments
+.venv/
+venv/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Private datasets
+data/raw/
+data/processed/
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
