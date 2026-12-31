@@ -1,0 +1,31 @@
+{
+    "model_name": "Logistic Regression",
+    "model_version": "1.0.0",
+    "target": "late_delivery_risk",
+    "features": [
+        "shipping_mode",
+        "category_name",
+        "order_item_quantity"
+    ],
+    "categorical_features": [
+        "shipping_mode",
+        "category_name"
+    ],
+    "numerical_features": [
+        "order_item_quantity"
+    ],
+    "training_rows": 115832,
+    "validation_rows": 38694,
+    "test_rows": 22301,
+    "evaluation_method": "Chronological order-grouped split",
+    "prediction_unit": "Order item",
+    "test_metrics": {
+        "model": "Logistic Regression",
+        "accuracy": 0.6963364871530424,
+        "precision": 0.8676697530864198,
+        "recall": 0.5401921537229784,
+        "f1_score": 0.6658442711931314,
+        "roc_auc": 0.7405103044825013,
+        "brier_score": 0.1919492342054818
+    }
+}

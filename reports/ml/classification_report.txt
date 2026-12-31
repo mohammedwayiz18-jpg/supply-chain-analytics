@@ -1,0 +1,8 @@
+               precision    recall  f1-score   support
+
+     Not Late       0.60      0.90      0.72      9811
+Late Delivery       0.87      0.54      0.67     12490
+
+     accuracy                           0.70     22301
+    macro avg       0.74      0.72      0.69     22301
+ weighted avg       0.75      0.70      0.69     22301

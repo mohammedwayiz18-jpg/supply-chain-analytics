@@ -1,0 +1,26 @@
+{
+    "data_source": "Synthetic Simulation",
+    "total_products": 8,
+    "models_evaluated": 5,
+    "initial_training_days": 30,
+    "validation_days": 30,
+    "testing_days": 30,
+    "total_test_predictions": 240,
+    "overall_mae": 4.451,
+    "overall_rmse": 6.6324,
+    "overall_wape_pct": 32.13,
+    "forecast_bias": -1.7608,
+    "baseline_mae": 5.1125,
+    "mae_improvement_pct": 12.94,
+    "total_actual_demand": 3325.0,
+    "total_predicted_demand": 2902.4,
+    "next_30_day_forecast": 2947.99,
+    "best_validation_model": "Weighted Moving Average",
+    "selected_models": {
+        "Exponential Smoothing": 3,
+        "Naive": 2,
+        "Moving Average": 2,
+        "Weighted Moving Average": 1
+    },
+    "generated_at": "2026-12-31T13:48:18.106644+00:00"
+}
