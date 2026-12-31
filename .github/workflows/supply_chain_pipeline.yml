@@ -1,0 +1,209 @@
+name: Supply Chain Analytics Pipeline
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "30 3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: supply-chain-daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+
+  analytics-pipeline:
+
+    name: Run Supply Chain Analytics
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 30
+
+    steps:
+
+      - name: Checkout Real-Time Analytics Branch
+        uses: actions/checkout@v4
+        with:
+          ref: realtime-v2
+          fetch-depth: 1
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: dashboard/requirements.txt
+
+      - name: Install Analytics Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r dashboard/requirements.txt
+
+      - name: Verify Database Configuration
+        env:
+          REALTIME_DATABASE_URL: ${{ secrets.REALTIME_DATABASE_URL }}
+        run: |
+          python - <<'PY'
+          import os
+
+          from sqlalchemy import create_engine, text
+
+          url = os.getenv("REALTIME_DATABASE_URL")
+
+          if not url:
+              raise SystemExit("Database secret is missing.")
+
+          try:
+              engine = create_engine(
+                  url,
+                  pool_pre_ping=True,
+                  connect_args={"connect_timeout": 20}
+              )
+
+              with engine.connect() as connection:
+
+                  connection.execute(text("SELECT 1"))
+
+              print("Database connectivity verified.")
+
+          except Exception as error:
+
+              print("Database verification failed.")
+              print("Error type:", type(error).__name__)
+
+              raise SystemExit(1)
+          PY
+
+      - name: Execute Eight-Stage Analytics Pipeline
+        env:
+          REALTIME_DATABASE_URL: ${{ secrets.REALTIME_DATABASE_URL }}
+        run: |
+          if ! python -m automation.run_pipeline > "$RUNNER_TEMP/pipeline-output.log" 2>&1; then
+            echo "Analytics pipeline failed."
+            exit 1
+          fi
+
+          echo "Analytics pipeline completed successfully."
+
+      - name: Validate Pipeline Results
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          report = Path(
+              "reports/pipeline/pipeline_summary.json"
+          )
+
+          if not report.exists():
+              raise SystemExit("Pipeline summary missing.")
+
+          data = json.loads(
+              report.read_text(encoding="utf-8")
+          )
+
+          print("Pipeline status:", data["pipeline_status"])
+          print("Total steps:", data["total_steps"])
+          print("Successful steps:", data["successful_steps"])
+          print("Failed steps:", data["failed_steps"])
+          print("Success rate:", data["success_rate_pct"])
+          print("Duration:", data["total_duration_seconds"])
+
+          if data["pipeline_status"] != "SUCCESS":
+              raise SystemExit("Pipeline execution failed.")
+
+          if data["successful_steps"] != 8:
+              raise SystemExit("Incomplete pipeline execution.")
+          PY
+
+      - name: Generate GitHub Execution Summary
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          data = json.loads(
+              Path(
+                  "reports/pipeline/pipeline_summary.json"
+              ).read_text(encoding="utf-8")
+          )
+
+          with open(
+              os.environ["GITHUB_STEP_SUMMARY"],
+              "a",
+              encoding="utf-8"
+          ) as summary:
+
+              summary.write(
+                  "# Supply Chain Analytics Execution\n\n"
+              )
+
+              summary.write(
+                  f"**Status:** {data['pipeline_status']}\n\n"
+              )
+
+              summary.write(
+                  f"**Success rate:** {data['success_rate_pct']}%\n\n"
+              )
+
+              summary.write(
+                  f"**Duration:** {data['total_duration_seconds']} seconds\n\n"
+              )
+
+              summary.write(
+                  "| Module | Status | Duration |\n"
+              )
+
+              summary.write(
+                  "|---|---|---:|\n"
+              )
+
+              for step in data["steps"]:
+
+                  summary.write(
+                      f"| {step['step_name']} "
+                      f"| {step['status']} "
+                      f"| {step['duration_seconds']}s |\n"
+                  )
+          PY
+
+      - name: Update Published Simulation Reports
+        run: |
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -u -- \
+            reports/simulation/ \
+            reports/simulation_optimization/ \
+            reports/procurement/ \
+            reports/forecast_evaluation/
+
+          if git diff --cached --quiet; then
+
+            echo "No report changes detected."
+
+          else
+
+            git commit -m "Refresh simulated supply chain analytics reports"
+
+            git push origin HEAD:realtime-v2
+
+          fi
+
+      - name: Pipeline Completion
+        if: success()
+        run: |
+          echo "Cloud analytics pipeline completed successfully."
+          echo "Dashboard reports synchronized."
+
+      - name: Pipeline Failure
+        if: failure()
+        run: |
+          echo "Cloud analytics pipeline failed."
+          echo "Review the failed workflow step."
