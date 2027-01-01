@@ -1,6 +1,8 @@
 
 # 📦 Supply Chain Analytics and Optimization
 
+[![Launch Live Dashboard](https://img.shields.io/badge/Launch_Live_Dashboard-Streamlit_V2-006D77?style=for-the-badge&logo=streamlit&logoColor=white)](https://supply-chain-analytics-pwygavyaqsztkarmkn2ank.streamlit.app/)
+
 [**Supply Chain Control Tower V2**](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2) · [Dashboard screenshots](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#dashboard-tour) · [Architecture diagram](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/blob/realtime-v2/docs/architecture/supply-chain-architecture.png) · [Pipeline runs](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml)
 
 An end-to-end data analytics project designed to analyze supply chain performance, identify logistics inefficiencies, forecast demand, and optimize inventory planning through data-driven decision-making.
