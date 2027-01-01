@@ -32,6 +32,28 @@ The five proposals total **838 units**. Adding these to the 662 units across all
 
 The [inventory policy comparison](reports/simulation_optimization/policy_comparison.csv) shows why the 376-unit shortfall differs from the purchase quantity. The shortfall measures the gap to each reorder point. Proposed purchases also cover the next review period.
 
+## Dashboard tour
+
+These three views follow the same eight products through a 90-day synthetic demand scenario. The forecast measures model performance. The purchase policy uses average simulated demand and supplier lead times.
+
+### 1. How much demand should we plan for?
+
+The [forecast](reports/forecast_evaluation/evaluation_summary.json) projects **2,948 units** over 30 days. The held-out test produced 32.13% weighted absolute percentage error, so planners should check product-level misses before committing inventory.
+
+![Demand dashboard showing 9,738 historical units and forecasts for 7, 14 and 30 days](docs/screenshots/demand.webp)
+
+### 2. Where could inventory run out?
+
+The [inventory review](reports/simulation_optimization/stockout_predictions.csv) found one product already out of stock and another at critical stock. The remaining seven products with estimated coverage averaged **6.34 days** of supply.
+
+![Inventory dashboard showing 662 units on hand, a 376-unit shortfall and 6.34 days of average coverage](docs/screenshots/inventory.webp)
+
+### 3. Which purchases need review?
+
+The [purchase proposals](reports/procurement/proposed_purchase_orders.csv) cover **838 units across five products**. The projected total of 1,500 assumes all proposed units arrive before further consumption. No orders were placed.
+
+![Procurement dashboard showing five proposed purchases, including one emergency and one critical purchase](docs/screenshots/procurement.webp)
+
 ## How the system works
 
 ![Supply Chain System Architecture](docs/architecture/supply-chain-architecture.png)
@@ -113,4 +135,3 @@ Run rolling 30-day tests across multiple simulation seeds. Compare per-product b
 ---
 
 Built by [Kattubadi Mohammed Wayiz](https://github.com/mohammedwayiz18-jpg).
-
