@@ -34,20 +34,7 @@ The [inventory policy comparison](reports/simulation_optimization/policy_compari
 
 ## How the system works
 
-```mermaid
-flowchart LR
-    A["Simulated orders"] --> B["FastAPI"]
-    B --> C[("Neon PostgreSQL")]
-    C --> D["SQL views and alerts"]
-    D --> E["Streamlit control tower"]
-    C --> F["Inventory snapshot"]
-    F --> G["90-day demand simulation"]
-    G --> H["Forecast evaluation"]
-    G --> I["Inventory and purchase scenarios"]
-    H --> J["Published reports"]
-    I --> J
-    J --> E
-```
+![Supply Chain System Architecture](docs/architecture/supply-chain-architecture.png)
 
 **Operational monitoring.** The [event generator](realtime/stream_pipeline.py) sends synthetic orders to the API. [PostgreSQL triggers](sql/inventory_automation.sql) update stock and create alerts. The dashboard queries [operational views](sql/realtime_views.sql). Processing orders represent incoming demand. A stockout can suppress recorded orders, so zero orders alone cannot establish zero demand.
 
