@@ -1,279 +1,129 @@
+# Supply Chain Control Tower
 
-# 📦 Supply Chain Analytics and Optimization
+**Which products need a purchase review today, and where could a forecast miss leave us short?**
 
-An end-to-end data analytics project designed to analyze supply chain performance, identify logistics inefficiencies, forecast demand, and optimize inventory planning through data-driven decision-making.
+This portfolio project combines a simulated order stream, PostgreSQL inventory alerts and a Streamlit dashboard. It also evaluates delivery risk on historical DataCo orders and tests replenishment policies with synthetic demand.
 
-## 🛠️ Technology Stack
+[Forecast results](reports/forecast_evaluation/product_performance.csv) · [Purchase proposals](reports/procurement/proposed_purchase_orders.csv) · [Pipeline run](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/runs/52985475299) · [Historical analytics project](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/main)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## What the analysis found
 
-## 📌 Project Overview
+The results below describe the [December 31, 2026 simulation snapshot](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/85df75d271741fc247ed321500f1969e9cab44be/reports). Later runs can change the reports on this branch.
 
-This project transforms historical supply chain data into actionable business insights using Python, PostgreSQL, Power BI, and Streamlit.
+| Planning question | Evidence | Decision |
+|---|---|---|
+| Did product-level model selection help? | Mean absolute error fell from 5.1125 to 4.451 units per product-day, a **12.94% reduction** over the last-observation baseline. | Keep a baseline comparison for each product. Four improved, two tied and two performed worse. |
+| Where did forecasts fall short? | Total test demand was 3,325 units against a forecast of 2,902.4. Running shoes accounted for 292 units of the 422.6-unit net shortfall. | Review the running-shoes forecast first. The selected baseline predicted 390 units against 682 observed. |
+| What needs attention first? | Office chairs had zero units on hand. Study desks had three. Both had a ten-day supplier lead time. | Review urgent supply options for these two products before reviewing larger orders. |
 
-The solution combines descriptive, diagnostic, predictive, and prescriptive analytics to support business decision-making.
+### Replenishment scenario
 
-## 🎯 Business Objectives
+The scenario uses a 95% target cycle service level, fixed lead times and a seven-day review period. The policy triggers a review when on-hand stock reaches or falls below the reorder point.
 
-- Analyze revenue, profitability, and customer performance.
-- Identify shipping inefficiencies and delivery risks.
-- Evaluate product and category performance.
-- Forecast future demand relative to historical data.
-- Calculate safety stock and reorder points.
-- Prioritize inventory using ABC classification.
-- Automate analytical reporting and data quality checks.
+| Product | On hand | Proposed purchase | Priority |
+|---|---:|---:|---|
+| Office chair | 0 | 120 | Emergency |
+| Study desk | 3 | 142 | Critical |
+| Running shoes | 107 | 247 | Urgent |
+| Bluetooth speaker | 68 | 227 | Urgent |
+| Smart watch | 79 | 102 | Standard |
 
-## 🏗️ Project Architecture
+The five proposals total **838 units**. Adding these to the 662 units across all eight products gives 1,500 units before further consumption. The calculation assumes no outstanding orders or backorders. No purchases are submitted.
+
+The [inventory policy comparison](reports/simulation_optimization/policy_comparison.csv) shows why the 376-unit shortfall differs from the purchase quantity. The shortfall measures the gap to each reorder point. Proposed purchases also cover the next review period.
+
+## How the system works
 
 ```mermaid
-flowchart TD
-    A[DataCo Supply Chain Dataset] --> B[Data Cleaning]
-    B --> C[Data Validation]
-    C --> D[Feature Engineering]
-    D --> E[PostgreSQL Database]
-    E --> F[SQL Analytics]
-    D --> G[Python Analytics]
-    G --> H[Demand Forecasting]
-    G --> I[Inventory Optimization]
-    F --> J[Power BI Dashboard]
-    G --> K[Analytical Reports]
-    H --> K
-    I --> K
-    K --> L[Streamlit Application]
-    K --> J
-    K --> M[Automated Testing]
+flowchart LR
+    A["Simulated orders"] --> B["FastAPI"]
+    B --> C[("Neon PostgreSQL")]
+    C --> D["SQL views and alerts"]
+    D --> E["Streamlit control tower"]
+    C --> F["Inventory snapshot"]
+    F --> G["90-day demand simulation"]
+    G --> H["Forecast evaluation"]
+    G --> I["Inventory and purchase scenarios"]
+    H --> J["Published reports"]
+    I --> J
+    J --> E
 ```
 
-## 📊 Key Business Findings
+**Operational monitoring.** The [event generator](realtime/stream_pipeline.py) sends synthetic orders to the API. [PostgreSQL triggers](sql/inventory_automation.sql) update stock and create alerts. The dashboard queries [operational views](sql/realtime_views.sql). Processing orders represent incoming demand. A stockout can suppress recorded orders, so zero orders alone cannot establish zero demand.
 
-Approximate results from the historical dataset:
+**Forecast evaluation.** The [simulator](forecasting/demand_simulator.py) generates 720 product-days for eight products with weekend effects, promotions, trend and random variation. The [evaluation script](forecasting/forecast_evaluation.py) compares naive, moving average, weighted moving average, exponential smoothing and weekly seasonal naive forecasts.
 
-| Business Metric | Result |
-|---|---:|
-| Total Revenue | 33.05 Million |
-| Total Profit | 3.97 Million |
-| Total Orders | 66,000 |
-| Total Customers | 21,000 |
-| Units Sold | 384,000 |
-| Profit Margin | 12% |
-| Late Delivery Rate | 57% |
+1. Fit on the first 30 days and select the lowest validation MAE per product on days 31–60.
+2. Refit the selected models on 60 days and evaluate on the final 30 days, giving 240 held-out predictions.
+3. Refit on all 90 days to generate the next 30-day scenario.
 
-The late delivery rate is measured at the eligible order-item level.
+[Held-out results](reports/forecast_evaluation/evaluation_summary.json) show 32.13% weighted absolute percentage error and a mean signed error of −1.76 units per product-day. One synthetic test period gives limited evidence about future performance. The [purchase engine](forecasting/purchase_recommendations.py) uses simulated average daily demand for planning. The forecast comparison is a separate experiment.
 
-## 🔍 Analytical Modules
+**Delivery risk.** A [logistic regression model](models/model_metadata.json) estimates late-delivery risk per historical order item from shipping mode, category and quantity. A chronological split kept each order together. On 22,301 test items, ROC AUC was 0.741, precision was 86.77% and recall was 54.02%. The model missed almost half of late items, so the dashboard supports human review. Unsupported inputs remain unscored.
 
-### 1. Data Cleaning and Feature Engineering
+## Try the dashboard locally
 
-- Missing value handling
-- Data type standardization
-- Duplicate validation
-- Date transformation
-- Delivery delay calculations
-- Business feature creation
+### Quick demo with published reports
 
-### 2. PostgreSQL and SQL Analytics
-
-- Fact and dimension tables
-- Star schema data modeling
-- SQL joins and aggregations
-- Business KPI calculations
-- Analytical SQL views
-
-### 3. Exploratory Data Analysis
-
-- Revenue and profitability trends
-- Shipping performance analysis
-- Product category analysis
-- Customer performance analysis
-
-### 4. Demand Forecasting
-
-- Naive forecasting baseline
-- Holt-Winters exponential smoothing
-- Chronological train-test evaluation
-- MAE and RMSE model comparison
-- Six-month demand forecasting
-
-### 5. Inventory Optimization
-
-- ABC inventory classification
-- Safety stock calculation
-- Reorder point calculation
-- Replenishment recommendations
-
-Inventory recommendations are based on simulated
-stock levels and the following assumptions:
-
-- Target service level: 95%
-- Lead time: 7 days
-- Review period: 7 days
-
-## 📈 Power BI Dashboards
-
-The Power BI report contains:
-
-1. Executive Overview
-2. Logistics Performance
-3. Product and Customer Analytics
-4. Demand Forecasting and Inventory Optimization
-
-## 🌐 Streamlit Application
-
-The interactive application provides:
-
-- Executive KPI cards
-- Interactive Plotly visualizations
-- Shipping mode filters
-- Product category analysis
-- Forecast model comparisons
-- Inventory recommendations
-- Downloadable CSV reports
-
-## 📂 Project Structure
-
-```text
-supply-chain-analytics/
-├── .streamlit/
-├── dashboard/
-│   └── app.py
-├── data/
-├── notebooks/
-├── powerbi/
-├── reports/
-├── sql/
-├── src/
-│   ├── data_cleaning.py
-│   ├── data_validation.py
-│   ├── feature_engineering.py
-│   ├── database.py
-│   ├── eda.py
-│   ├── kpi_analysis.py
-│   ├── demand_forecasting.py
-│   └── inventory_optimization.py
-├── tests/
-├── .env.example
-├── .gitignore
-├── main.py
-├── requirements.txt
-└── README.md
-```
-
-## 🚀 Installation and Setup
-
-Clone the repository:
-
-```bash
-git clone https://github.com/mohammedwayiz18-jpg/supply-chain-analytics.git
-cd supply-chain-analytics
-```
-
-Create a virtual environment:
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment on Windows:
+Use Python 3.12 and PowerShell. This page reads the committed evaluation CSVs and runs without a database connection.
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+git clone --branch realtime-v2 https://github.com/mohammedwayiz18-jpg/supply-chain-analytics.git
+Set-Location supply-chain-analytics
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r dashboard/requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run dashboard/forecast_performance.py --server.port 8506
 ```
 
-Install dependencies:
+Open [localhost:8506](http://localhost:8506). Select **Running Shoes** to inspect the largest forecast miss, then **Wireless Headphones** to compare an improved forecast.
 
-```bash
-pip install -r requirements.txt
+### Full control tower
+
+Install the API dependencies alongside the dashboard packages.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r data/simulated/requirements-realtime.txt
 ```
 
-## ⚙️ Run Analytics Pipeline
+Use a dedicated PostgreSQL demo database. Run the following SQL files in order in the database SQL editor.
 
-Configure the dataset, cleaned data, PostgreSQL
-database, and environment variables before running
-the analytics pipeline.
+1. [Create the schema](sql/realtime_schema.sql)
+2. [Seed the simulated inventory](sql/inventory_seed.sql)
+3. [Install inventory triggers and alerts](sql/inventory_automation.sql)
+4. [Create operational views](sql/realtime_views.sql)
+5. [Create shipment views](sql/shipment_analytics.sql)
 
-```bash
-python main.py
+Set `REALTIME_DATABASE_URL` in a local, untracked `.env` file at the repository root. Use your provider’s connection details and the `postgresql+psycopg://` driver prefix. Keep credentials out of Git and screenshots.
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run dashboard/realtime_dashboard.py --server.port 8502
 ```
 
-The pipeline executes:
+Open [localhost:8502](http://localhost:8502). For the optional transaction demo, run each command in a separate terminal from the repository root. Start the API first. The simulator changes the demo inventory. Stop each service with Ctrl+C.
 
-- Exploratory data analysis
-- KPI report generation
-- Demand forecasting
-- Inventory optimization
-- Report validation
-- Automated testing
-
-## 🧪 Run Automated Tests
-
-```bash
-python -m pytest tests/ -v
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8000
+.\.venv\Scripts\python.exe -m realtime.stream_pipeline
+.\.venv\Scripts\python.exe -m realtime.shipment_processor
 ```
 
-## 💻 Launch Streamlit Dashboard
+## Automation and reproducibility
 
-With the generated report CSV files available:
+After generating orders, refresh the eight analytics stages locally.
 
-```bash
-python -m streamlit run dashboard/app.py
+```powershell
+.\.venv\Scripts\python.exe -m automation.run_pipeline
 ```
 
-Open:
+The [pipeline](automation/run_pipeline.py) records stage durations, checks report generation and stops on failure. The [GitHub Actions workflow](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/blob/main/.github/workflows/supply_chain_pipeline.yml) runs from `main`, checks out `realtime-v2` and schedules a daily refresh at 03:30 UTC (09:00 IST). It requires a repository secret named `REALTIME_DATABASE_URL` and permission to update the report branch.
 
-http://localhost:8501
+The workflow refreshes tracked simulation, optimization, procurement and evaluation reports. It does not run the continuous order generator or shipment processor. Local monitoring reads execution files under `reports/pipeline/`. Cloud runs are visible in [GitHub Actions](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml).
 
-## 📚 Dataset
+## Next experiment
 
-DataCo Smart Supply Chain historical dataset.
-
-Raw and processed datasets are excluded from the
-repository to protect customer information and
-respect data redistribution requirements.
-
-## ⚠️ Project Limitations
-
-- Forecasts are based on historical demand.
-- Inventory stock levels are simulated.
-- Replenishment recommendations depend on
-  assumed operational parameters.
-- Actual cost savings have not been measured.
-- The analytics pipeline requires prepared data
-  and database configuration.
-
-## 🔮 Future Enhancements
-
-- Real-time supply chain monitoring
-- Advanced demand forecasting models
-- Supplier performance analytics
-- Dynamic inventory optimization
-- Cloud-based data pipelines
-- Automated dashboard refresh
-
-## 👨‍💻 Author
-
-**Kattubadi Mohammed Wayiz**
-
-Data Analyst | Python | SQL | Power BI |
-Business Intelligence | Predictive Analytics
-
-GitHub: https://github.com/mohammedwayiz18-jpg
+Run rolling 30-day tests across multiple simulation seeds. Compare per-product bias and stockout frequency under the existing policy and a forecast-driven alternative before drawing conclusions about cost savings.
 
 ---
 
-⭐ If you find this project useful, consider
-giving the repository a star.
+Built by [Kattubadi Mohammed Wayiz](https://github.com/mohammedwayiz18-jpg).
 
-[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wayiz-supply-chain-analytics.streamlit.app)
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics)
-
-## Live Project Demo
-
-Explore the interactive Supply Chain Analytics and Optimization dashboard:
-
-https://wayiz-supply-chain-analytics.streamlit.app
