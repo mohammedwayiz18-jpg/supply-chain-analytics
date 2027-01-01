@@ -1,0 +1,19 @@
+{
+    "data_source": "Synthetic Simulation",
+    "simulation_days": 90,
+    "random_seed": 42,
+    "total_products": 8,
+    "total_records": 720,
+    "total_simulated_units": 9738,
+    "average_daily_units": 108.2,
+    "training_days": 60,
+    "testing_days": 30,
+    "training_records": 480,
+    "testing_records": 240,
+    "promotion_events": 56,
+    "highest_demand_product": "Running Shoes",
+    "highest_demand_units": 2035,
+    "start_date": "2026-10-02",
+    "end_date": "2026-12-30",
+    "generated_at": "2026-12-31T14:59:29.940029+00:00"
+}

@@ -48,3 +48,54 @@ data/processed/
 # System files
 .DS_Store
 Thumbs.db
+# Environment secrets
+.env
+.venv/
+
+# Automation logs
+logs/
+*.log
+
+# Pipeline execution history
+reports/pipeline/
+
+# Dashboard backups
+dashboard/*_backup_*.py
+
+# Python cache
+__pycache__/
+*.pycdashboard/requirements_backup_*.txt
+
+# Deployment exclusions
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+logs/
+.streamlit/secrets.toml
+
+# Backup files
+*_backup_*.py
+*_backup_*.txt
+*_backup.py
+dashboard/requirements_backup_*.txt
+
+# Local execution history
+reports/pipeline/
+
+# Local database files
+*.sqlite
+*.sqlite3
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Development files
+.ipynb_checkpoints/
+.DS_Store
