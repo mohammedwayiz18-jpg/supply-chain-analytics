@@ -1,5 +1,7 @@
 # Supply Chain Control Tower
 
+[![Launch Live Dashboard](https://img.shields.io/badge/Launch_Live_Dashboard-Streamlit_V2-006D77?style=for-the-badge&logo=streamlit&logoColor=white)](https://supply-chain-analytics-pwygavyaqsztkarmkn2ank.streamlit.app/)
+
 **Which products need a purchase review today, and where could a forecast miss leave us short?**
 
 This portfolio project combines a simulated order stream, PostgreSQL inventory alerts and a Streamlit dashboard. It also evaluates delivery risk on historical DataCo orders and tests replenishment policies with synthetic demand.
