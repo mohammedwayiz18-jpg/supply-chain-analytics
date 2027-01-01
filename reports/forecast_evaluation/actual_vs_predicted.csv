@@ -1,241 +1,241 @@
 product_id,product_name,order_date,actual_demand,predicted_demand,baseline_demand,absolute_error,best_model,data_source
-P001,Wireless Headphones,2026-12-01,17.0,14.704761904761904,22.0,2.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-02,14.0,14.704761904761904,22.0,0.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-03,6.0,14.704761904761904,22.0,8.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-04,18.0,14.704761904761904,22.0,3.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-05,28.0,14.704761904761904,22.0,13.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-06,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-07,13.0,14.704761904761904,22.0,1.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-08,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-09,6.0,14.704761904761904,22.0,8.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-10,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-11,19.0,14.704761904761904,22.0,4.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-12,11.0,14.704761904761904,22.0,3.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-13,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-14,19.0,14.704761904761904,22.0,4.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-15,18.0,14.704761904761904,22.0,3.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-16,18.0,14.704761904761904,22.0,3.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-17,16.0,14.704761904761904,22.0,1.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-18,13.0,14.704761904761904,22.0,1.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-19,23.0,14.704761904761904,22.0,8.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-20,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-21,18.0,14.704761904761904,22.0,3.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-22,24.0,14.704761904761904,22.0,9.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-23,13.0,14.704761904761904,22.0,1.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-24,7.0,14.704761904761904,22.0,7.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-25,16.0,14.704761904761904,22.0,1.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-26,15.0,14.704761904761904,22.0,0.29523809523809597,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-27,23.0,14.704761904761904,22.0,8.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-28,7.0,14.704761904761904,22.0,7.704761904761904,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-29,16.0,14.704761904761904,22.0,1.295238095238096,Weighted Moving Average,Synthetic Simulation
-P001,Wireless Headphones,2026-12-30,11.0,14.704761904761904,22.0,3.704761904761904,Weighted Moving Average,Synthetic Simulation
-P002,Laptop Backpack,2026-12-01,10.0,9.0,9.0,1.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-02,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-03,7.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-04,6.0,9.0,9.0,3.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-05,15.0,9.0,9.0,6.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-06,12.0,9.0,9.0,3.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-07,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-08,8.0,9.0,9.0,1.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-09,14.0,9.0,9.0,5.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-10,4.0,9.0,9.0,5.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-11,9.0,9.0,9.0,0.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-12,7.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-13,13.0,9.0,9.0,4.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-14,9.0,9.0,9.0,0.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-15,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-16,3.0,9.0,9.0,6.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-17,22.0,9.0,9.0,13.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-18,14.0,9.0,9.0,5.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-19,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-20,12.0,9.0,9.0,3.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-21,6.0,9.0,9.0,3.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-22,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-23,18.0,9.0,9.0,9.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-24,7.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-25,6.0,9.0,9.0,3.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-26,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-27,8.0,9.0,9.0,1.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-28,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-29,11.0,9.0,9.0,2.0,Naive,Synthetic Simulation
-P002,Laptop Backpack,2026-12-30,5.0,9.0,9.0,4.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-01,20.0,13.0,13.0,7.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-02,15.0,13.0,13.0,2.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-03,17.0,13.0,13.0,4.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-04,32.0,13.0,13.0,19.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-05,20.0,13.0,13.0,7.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-06,31.0,13.0,13.0,18.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-07,19.0,13.0,13.0,6.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-08,29.0,13.0,13.0,16.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-09,13.0,13.0,13.0,0.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-10,47.0,13.0,13.0,34.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-11,20.0,13.0,13.0,7.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-12,23.0,13.0,13.0,10.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-13,35.0,13.0,13.0,22.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-14,15.0,13.0,13.0,2.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-15,23.0,13.0,13.0,10.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-16,28.0,13.0,13.0,15.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-17,15.0,13.0,13.0,2.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-18,14.0,13.0,13.0,1.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-19,32.0,13.0,13.0,19.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-20,30.0,13.0,13.0,17.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-21,20.0,13.0,13.0,7.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-22,15.0,13.0,13.0,2.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-23,22.0,13.0,13.0,9.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-24,16.0,13.0,13.0,3.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-25,7.0,13.0,13.0,6.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-26,24.0,13.0,13.0,11.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-27,25.0,13.0,13.0,12.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-28,32.0,13.0,13.0,19.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-29,24.0,13.0,13.0,11.0,Naive,Synthetic Simulation
-P003,Running Shoes,2026-12-30,19.0,13.0,13.0,6.0,Naive,Synthetic Simulation
-P004,Office Chair,2026-12-01,6.0,5.748861455689789,5.0,0.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-02,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-03,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-04,10.0,5.748861455689789,5.0,4.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-05,5.0,5.748861455689789,5.0,0.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-06,11.0,5.748861455689789,5.0,5.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-07,9.0,5.748861455689789,5.0,3.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-08,6.0,5.748861455689789,5.0,0.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-09,8.0,5.748861455689789,5.0,2.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-10,0.0,5.748861455689789,5.0,5.748861455689789,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-11,10.0,5.748861455689789,5.0,4.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-12,6.0,5.748861455689789,5.0,0.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-13,10.0,5.748861455689789,5.0,4.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-14,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-15,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-16,9.0,5.748861455689789,5.0,3.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-17,7.0,5.748861455689789,5.0,1.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-18,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-19,3.0,5.748861455689789,5.0,2.748861455689789,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-20,6.0,5.748861455689789,5.0,0.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-21,7.0,5.748861455689789,5.0,1.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-22,7.0,5.748861455689789,5.0,1.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-23,2.0,5.748861455689789,5.0,3.748861455689789,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-24,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-25,14.0,5.748861455689789,5.0,8.251138544310212,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-26,11.0,5.748861455689789,5.0,5.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-27,10.0,5.748861455689789,5.0,4.251138544310211,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-28,7.0,5.748861455689789,5.0,1.2511385443102112,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-29,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P004,Office Chair,2026-12-30,4.0,5.748861455689789,5.0,1.7488614556897888,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-01,5.0,11.356779940968309,10.0,6.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-02,10.0,11.356779940968309,10.0,1.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-03,6.0,11.356779940968309,10.0,5.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-04,12.0,11.356779940968309,10.0,0.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-05,11.0,11.356779940968309,10.0,0.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-06,9.0,11.356779940968309,10.0,2.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-07,11.0,11.356779940968309,10.0,0.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-08,8.0,11.356779940968309,10.0,3.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-09,18.0,11.356779940968309,10.0,6.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-10,9.0,11.356779940968309,10.0,2.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-11,5.0,11.356779940968309,10.0,6.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-12,12.0,11.356779940968309,10.0,0.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-13,12.0,11.356779940968309,10.0,0.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-14,9.0,11.356779940968309,10.0,2.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-15,8.0,11.356779940968309,10.0,3.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-16,17.0,11.356779940968309,10.0,5.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-17,8.0,11.356779940968309,10.0,3.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-18,13.0,11.356779940968309,10.0,1.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-19,10.0,11.356779940968309,10.0,1.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-20,6.0,11.356779940968309,10.0,5.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-21,11.0,11.356779940968309,10.0,0.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-22,12.0,11.356779940968309,10.0,0.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-23,7.0,11.356779940968309,10.0,4.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-24,6.0,11.356779940968309,10.0,5.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-25,8.0,11.356779940968309,10.0,3.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-26,14.0,11.356779940968309,10.0,2.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-27,19.0,11.356779940968309,10.0,7.643220059031691,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-28,11.0,11.356779940968309,10.0,0.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-29,9.0,11.356779940968309,10.0,2.356779940968309,Exponential Smoothing,Synthetic Simulation
-P005,Smart Watch,2026-12-30,9.0,11.356779940968309,10.0,2.356779940968309,Exponential Smoothing,Synthetic Simulation
-P006,Yoga Mat,2026-12-01,14.0,16.428571428571427,16.0,2.428571428571427,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-02,49.0,16.428571428571427,16.0,32.57142857142857,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-03,35.0,16.428571428571427,16.0,18.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-04,21.0,16.428571428571427,16.0,4.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-05,29.0,16.428571428571427,16.0,12.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-06,19.0,16.428571428571427,16.0,2.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-07,18.0,16.428571428571427,16.0,1.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-08,18.0,16.428571428571427,16.0,1.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-09,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-10,17.0,16.428571428571427,16.0,0.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-11,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-12,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-13,23.0,16.428571428571427,16.0,6.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-14,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-15,19.0,16.428571428571427,16.0,2.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-16,11.0,16.428571428571427,16.0,5.428571428571427,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-17,12.0,16.428571428571427,16.0,4.428571428571427,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-18,25.0,16.428571428571427,16.0,8.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-19,15.0,16.428571428571427,16.0,1.428571428571427,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-20,27.0,16.428571428571427,16.0,10.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-21,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-22,13.0,16.428571428571427,16.0,3.428571428571427,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-23,20.0,16.428571428571427,16.0,3.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-24,21.0,16.428571428571427,16.0,4.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-25,23.0,16.428571428571427,16.0,6.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-26,22.0,16.428571428571427,16.0,5.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-27,17.0,16.428571428571427,16.0,0.571428571428573,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-28,16.0,16.428571428571427,16.0,0.42857142857142705,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-29,16.0,16.428571428571427,16.0,0.42857142857142705,Moving Average,Synthetic Simulation
-P006,Yoga Mat,2026-12-30,16.0,16.428571428571427,16.0,0.42857142857142705,Moving Average,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-01,15.0,19.864717879230323,19.0,4.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-02,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-03,15.0,19.864717879230323,19.0,4.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-04,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-05,25.0,19.864717879230323,19.0,5.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-06,24.0,19.864717879230323,19.0,4.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-07,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-08,10.0,19.864717879230323,19.0,9.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-09,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-10,21.0,19.864717879230323,19.0,1.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-11,22.0,19.864717879230323,19.0,2.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-12,20.0,19.864717879230323,19.0,0.13528212076967705,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-13,17.0,19.864717879230323,19.0,2.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-14,21.0,19.864717879230323,19.0,1.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-15,13.0,19.864717879230323,19.0,6.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-16,19.0,19.864717879230323,19.0,0.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-17,24.0,19.864717879230323,19.0,4.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-18,9.0,19.864717879230323,19.0,10.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-19,25.0,19.864717879230323,19.0,5.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-20,40.0,19.864717879230323,19.0,20.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-21,13.0,19.864717879230323,19.0,6.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-22,12.0,19.864717879230323,19.0,7.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-23,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-24,10.0,19.864717879230323,19.0,9.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-25,19.0,19.864717879230323,19.0,0.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-26,20.0,19.864717879230323,19.0,0.13528212076967705,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-27,25.0,19.864717879230323,19.0,5.135282120769677,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-28,7.0,19.864717879230323,19.0,12.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-29,17.0,19.864717879230323,19.0,2.864717879230323,Exponential Smoothing,Synthetic Simulation
-P007,Bluetooth Speaker,2026-12-30,16.0,19.864717879230323,19.0,3.864717879230323,Exponential Smoothing,Synthetic Simulation
-P008,Study Desk,2026-12-01,6.0,6.642857142857143,3.0,0.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-02,5.0,6.642857142857143,3.0,1.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-03,6.0,6.642857142857143,3.0,0.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-04,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-05,13.0,6.642857142857143,3.0,6.357142857142857,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-06,10.0,6.642857142857143,3.0,3.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-07,8.0,6.642857142857143,3.0,1.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-08,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-09,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-10,4.0,6.642857142857143,3.0,2.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-11,3.0,6.642857142857143,3.0,3.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-12,8.0,6.642857142857143,3.0,1.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-13,8.0,6.642857142857143,3.0,1.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-14,6.0,6.642857142857143,3.0,0.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-15,3.0,6.642857142857143,3.0,3.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-16,9.0,6.642857142857143,3.0,2.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-17,11.0,6.642857142857143,3.0,4.357142857142857,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-18,4.0,6.642857142857143,3.0,2.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-19,11.0,6.642857142857143,3.0,4.357142857142857,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-20,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-21,8.0,6.642857142857143,3.0,1.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-22,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-23,1.0,6.642857142857143,3.0,5.642857142857143,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-24,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-25,10.0,6.642857142857143,3.0,3.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-26,3.0,6.642857142857143,3.0,3.6428571428571432,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-27,9.0,6.642857142857143,3.0,2.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-28,9.0,6.642857142857143,3.0,2.3571428571428568,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-29,7.0,6.642857142857143,3.0,0.35714285714285676,Moving Average,Synthetic Simulation
-P008,Study Desk,2026-12-30,16.0,6.642857142857143,3.0,9.357142857142858,Moving Average,Synthetic Simulation
+P001,Wireless Headphones,2026-12-02,19.0,11.0,11.0,8.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-03,12.0,11.0,11.0,1.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-04,18.0,11.0,11.0,7.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-05,16.0,11.0,11.0,5.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-06,13.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-07,13.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-08,8.0,11.0,11.0,3.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-09,13.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-10,9.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-11,10.0,11.0,11.0,1.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-12,25.0,11.0,11.0,14.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-13,25.0,11.0,11.0,14.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-14,9.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-15,13.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-16,16.0,11.0,11.0,5.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-17,7.0,11.0,11.0,4.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-18,24.0,11.0,11.0,13.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-19,48.0,11.0,11.0,37.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-20,9.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-21,16.0,11.0,11.0,5.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-22,11.0,11.0,11.0,0.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-23,18.0,11.0,11.0,7.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-24,6.0,11.0,11.0,5.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-25,16.0,11.0,11.0,5.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-26,15.0,11.0,11.0,4.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-27,27.0,11.0,11.0,16.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-28,12.0,11.0,11.0,1.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-29,10.0,11.0,11.0,1.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-30,13.0,11.0,11.0,2.0,Naive,Synthetic Simulation
+P001,Wireless Headphones,2026-12-31,12.0,11.0,11.0,1.0,Naive,Synthetic Simulation
+P002,Laptop Backpack,2026-12-02,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-03,7.0,9.5740446542228,10.0,2.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-04,6.0,9.5740446542228,10.0,3.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-05,15.0,9.5740446542228,10.0,5.425955345777201,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-06,12.0,9.5740446542228,10.0,2.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-07,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-08,8.0,9.5740446542228,10.0,1.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-09,14.0,9.5740446542228,10.0,4.425955345777201,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-10,4.0,9.5740446542228,10.0,5.574044654222799,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-11,9.0,9.5740446542228,10.0,0.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-12,7.0,9.5740446542228,10.0,2.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-13,13.0,9.5740446542228,10.0,3.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-14,9.0,9.5740446542228,10.0,0.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-15,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-16,3.0,9.5740446542228,10.0,6.574044654222799,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-17,22.0,9.5740446542228,10.0,12.4259553457772,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-18,14.0,9.5740446542228,10.0,4.425955345777201,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-19,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-20,12.0,9.5740446542228,10.0,2.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-21,6.0,9.5740446542228,10.0,3.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-22,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-23,18.0,9.5740446542228,10.0,8.4259553457772,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-24,7.0,9.5740446542228,10.0,2.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-25,6.0,9.5740446542228,10.0,3.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-26,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-27,8.0,9.5740446542228,10.0,1.5740446542227993,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-28,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-29,11.0,9.5740446542228,10.0,1.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-30,5.0,9.5740446542228,10.0,4.574044654222799,Exponential Smoothing,Synthetic Simulation
+P002,Laptop Backpack,2026-12-31,13.0,9.5740446542228,10.0,3.4259553457772007,Exponential Smoothing,Synthetic Simulation
+P003,Running Shoes,2026-12-02,32.0,19.285714285714285,23.0,12.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-03,15.0,19.285714285714285,23.0,4.285714285714285,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-04,29.0,19.285714285714285,23.0,9.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-05,20.0,19.285714285714285,23.0,0.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-06,16.0,19.285714285714285,23.0,3.2857142857142847,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-07,23.0,19.285714285714285,23.0,3.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-08,20.0,19.285714285714285,23.0,0.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-09,18.0,19.285714285714285,23.0,1.2857142857142847,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-10,28.0,19.285714285714285,23.0,8.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-11,15.0,19.285714285714285,23.0,4.285714285714285,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-12,29.0,19.285714285714285,23.0,9.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-13,38.0,19.285714285714285,23.0,18.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-14,15.0,19.285714285714285,23.0,4.285714285714285,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-15,14.0,19.285714285714285,23.0,5.285714285714285,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-16,25.0,19.285714285714285,23.0,5.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-17,23.0,19.285714285714285,23.0,3.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-18,20.0,19.285714285714285,23.0,0.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-19,20.0,19.285714285714285,23.0,0.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-20,27.0,19.285714285714285,23.0,7.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-21,16.0,19.285714285714285,23.0,3.2857142857142847,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-22,7.0,19.285714285714285,23.0,12.285714285714285,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-23,18.0,19.285714285714285,23.0,1.2857142857142847,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-24,19.0,19.285714285714285,23.0,0.2857142857142847,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-25,32.0,19.285714285714285,23.0,12.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-26,31.0,19.285714285714285,23.0,11.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-27,25.0,19.285714285714285,23.0,5.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-28,20.0,19.285714285714285,23.0,0.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-29,30.0,19.285714285714285,23.0,10.714285714285715,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-30,22.0,19.285714285714285,23.0,2.7142857142857153,Moving Average,Synthetic Simulation
+P003,Running Shoes,2026-12-31,26.0,19.285714285714285,23.0,6.714285714285715,Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-02,5.0,6.076190476190476,5.0,1.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-03,10.0,6.076190476190476,5.0,3.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-04,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-05,11.0,6.076190476190476,5.0,4.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-06,10.0,6.076190476190476,5.0,3.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-07,6.0,6.076190476190476,5.0,0.07619047619047592,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-08,8.0,6.076190476190476,5.0,1.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-09,0.0,6.076190476190476,5.0,6.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-10,10.0,6.076190476190476,5.0,3.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-11,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-12,2.0,6.076190476190476,5.0,4.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-13,8.0,6.076190476190476,5.0,1.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-14,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-15,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-16,9.0,6.076190476190476,5.0,2.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-17,7.0,6.076190476190476,5.0,0.9238095238095241,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-18,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-19,3.0,6.076190476190476,5.0,3.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-20,6.0,6.076190476190476,5.0,0.07619047619047592,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-21,7.0,6.076190476190476,5.0,0.9238095238095241,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-22,7.0,6.076190476190476,5.0,0.9238095238095241,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-23,2.0,6.076190476190476,5.0,4.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-24,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-25,14.0,6.076190476190476,5.0,7.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-26,11.0,6.076190476190476,5.0,4.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-27,10.0,6.076190476190476,5.0,3.923809523809524,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-28,6.0,6.076190476190476,5.0,0.07619047619047592,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-29,5.0,6.076190476190476,5.0,1.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-30,4.0,6.076190476190476,5.0,2.076190476190476,Weighted Moving Average,Synthetic Simulation
+P004,Office Chair,2026-12-31,6.0,6.076190476190476,5.0,0.07619047619047592,Weighted Moving Average,Synthetic Simulation
+P005,Smart Watch,2026-12-02,10.0,9.44974599878962,5.0,0.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-03,6.0,9.44974599878962,5.0,3.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-04,12.0,9.44974599878962,5.0,2.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-05,11.0,9.44974599878962,5.0,1.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-06,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-07,11.0,9.44974599878962,5.0,1.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-08,8.0,9.44974599878962,5.0,1.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-09,18.0,9.44974599878962,5.0,8.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-10,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-11,5.0,9.44974599878962,5.0,4.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-12,12.0,9.44974599878962,5.0,2.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-13,12.0,9.44974599878962,5.0,2.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-14,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-15,8.0,9.44974599878962,5.0,1.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-16,17.0,9.44974599878962,5.0,7.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-17,8.0,9.44974599878962,5.0,1.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-18,13.0,9.44974599878962,5.0,3.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-19,10.0,9.44974599878962,5.0,0.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-20,6.0,9.44974599878962,5.0,3.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-21,11.0,9.44974599878962,5.0,1.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-22,12.0,9.44974599878962,5.0,2.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-23,7.0,9.44974599878962,5.0,2.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-24,6.0,9.44974599878962,5.0,3.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-25,8.0,9.44974599878962,5.0,1.44974599878962,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-26,14.0,9.44974599878962,5.0,4.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-27,19.0,9.44974599878962,5.0,9.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-28,11.0,9.44974599878962,5.0,1.55025400121038,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-29,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-30,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P005,Smart Watch,2026-12-31,9.0,9.44974599878962,5.0,0.44974599878961996,Exponential Smoothing,Synthetic Simulation
+P006,Yoga Mat,2026-12-02,49.0,15.714285714285714,14.0,33.285714285714285,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-03,35.0,15.714285714285714,14.0,19.285714285714285,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-04,21.0,15.714285714285714,14.0,5.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-05,29.0,15.714285714285714,14.0,13.285714285714286,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-06,19.0,15.714285714285714,14.0,3.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-07,18.0,15.714285714285714,14.0,2.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-08,18.0,15.714285714285714,14.0,2.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-09,19.0,15.714285714285714,14.0,3.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-10,17.0,15.714285714285714,14.0,1.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-11,20.0,15.714285714285714,14.0,4.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-12,20.0,15.714285714285714,14.0,4.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-13,23.0,15.714285714285714,14.0,7.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-14,14.0,15.714285714285714,14.0,1.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-15,22.0,15.714285714285714,14.0,6.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-16,19.0,15.714285714285714,14.0,3.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-17,11.0,15.714285714285714,14.0,4.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-18,12.0,15.714285714285714,14.0,3.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-19,33.0,15.714285714285714,14.0,17.285714285714285,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-20,15.0,15.714285714285714,14.0,0.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-21,21.0,15.714285714285714,14.0,5.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-22,20.0,15.714285714285714,14.0,4.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-23,13.0,15.714285714285714,14.0,2.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-24,20.0,15.714285714285714,14.0,4.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-25,21.0,15.714285714285714,14.0,5.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-26,29.0,15.714285714285714,14.0,13.285714285714286,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-27,22.0,15.714285714285714,14.0,6.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-28,13.0,15.714285714285714,14.0,2.7142857142857135,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-29,16.0,15.714285714285714,14.0,0.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-30,16.0,15.714285714285714,14.0,0.2857142857142865,Moving Average,Synthetic Simulation
+P006,Yoga Mat,2026-12-31,16.0,15.714285714285714,14.0,0.2857142857142865,Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-02,15.0,19.704761904761906,19.0,4.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-03,16.0,19.704761904761906,19.0,3.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-04,15.0,19.704761904761906,19.0,4.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-05,21.0,19.704761904761906,19.0,1.2952380952380942,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-06,25.0,19.704761904761906,19.0,5.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-07,19.0,19.704761904761906,19.0,0.7047619047619058,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-08,16.0,19.704761904761906,19.0,3.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-09,10.0,19.704761904761906,19.0,9.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-10,16.0,19.704761904761906,19.0,3.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-11,21.0,19.704761904761906,19.0,1.2952380952380942,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-12,28.0,19.704761904761906,19.0,8.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-13,20.0,19.704761904761906,19.0,0.2952380952380942,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-14,13.0,19.704761904761906,19.0,6.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-15,17.0,19.704761904761906,19.0,2.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-16,21.0,19.704761904761906,19.0,1.2952380952380942,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-17,13.0,19.704761904761906,19.0,6.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-18,19.0,19.704761904761906,19.0,0.7047619047619058,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-19,31.0,19.704761904761906,19.0,11.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-20,16.0,19.704761904761906,19.0,3.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-21,24.0,19.704761904761906,19.0,4.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-22,32.0,19.704761904761906,19.0,12.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-23,13.0,19.704761904761906,19.0,6.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-24,12.0,19.704761904761906,19.0,7.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-25,16.0,19.704761904761906,19.0,3.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-26,14.0,19.704761904761906,19.0,5.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-27,25.0,19.704761904761906,19.0,5.295238095238094,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-28,15.0,19.704761904761906,19.0,4.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-29,18.0,19.704761904761906,19.0,1.7047619047619058,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-30,7.0,19.704761904761906,19.0,12.704761904761906,Weighted Moving Average,Synthetic Simulation
+P007,Bluetooth Speaker,2026-12-31,17.0,19.704761904761906,19.0,2.704761904761906,Weighted Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-02,5.0,6.857142857142857,6.0,1.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-03,6.0,6.857142857142857,6.0,0.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-04,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-05,13.0,6.857142857142857,6.0,6.142857142857143,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-06,10.0,6.857142857142857,6.0,3.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-07,8.0,6.857142857142857,6.0,1.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-08,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-09,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-10,4.0,6.857142857142857,6.0,2.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-11,3.0,6.857142857142857,6.0,3.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-12,8.0,6.857142857142857,6.0,1.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-13,8.0,6.857142857142857,6.0,1.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-14,6.0,6.857142857142857,6.0,0.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-15,3.0,6.857142857142857,6.0,3.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-16,9.0,6.857142857142857,6.0,2.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-17,11.0,6.857142857142857,6.0,4.142857142857143,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-18,4.0,6.857142857142857,6.0,2.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-19,11.0,6.857142857142857,6.0,4.142857142857143,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-20,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-21,8.0,6.857142857142857,6.0,1.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-22,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-23,1.0,6.857142857142857,6.0,5.857142857142857,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-24,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-25,10.0,6.857142857142857,6.0,3.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-26,3.0,6.857142857142857,6.0,3.8571428571428568,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-27,9.0,6.857142857142857,6.0,2.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-28,9.0,6.857142857142857,6.0,2.1428571428571432,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-29,7.0,6.857142857142857,6.0,0.14285714285714324,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-30,16.0,6.857142857142857,6.0,9.142857142857142,Moving Average,Synthetic Simulation
+P008,Study Desk,2026-12-31,6.0,6.857142857142857,6.0,0.8571428571428568,Moving Average,Synthetic Simulation

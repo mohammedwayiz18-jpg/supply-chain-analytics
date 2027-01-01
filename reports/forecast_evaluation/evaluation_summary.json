@@ -6,21 +6,21 @@
     "validation_days": 30,
     "testing_days": 30,
     "total_test_predictions": 240,
-    "overall_mae": 4.451,
-    "overall_rmse": 6.6324,
-    "overall_wape_pct": 32.13,
-    "forecast_bias": -1.7608,
-    "baseline_mae": 5.1125,
-    "mae_improvement_pct": 12.94,
-    "total_actual_demand": 3325.0,
-    "total_predicted_demand": 2902.4,
-    "next_30_day_forecast": 2947.99,
-    "best_validation_model": "Weighted Moving Average",
+    "overall_mae": 4.1615,
+    "overall_rmse": 6.2103,
+    "overall_wape_pct": 30.01,
+    "forecast_bias": -1.6589,
+    "baseline_mae": 4.6333,
+    "mae_improvement_pct": 10.18,
+    "total_actual_demand": 3328.0,
+    "total_predicted_demand": 2929.86,
+    "next_30_day_forecast": 3133.53,
+    "best_validation_model": "Moving Average",
     "selected_models": {
-        "Exponential Smoothing": 3,
-        "Naive": 2,
-        "Moving Average": 2,
-        "Weighted Moving Average": 1
+        "Moving Average": 3,
+        "Exponential Smoothing": 2,
+        "Weighted Moving Average": 2,
+        "Naive": 1
     },
-    "generated_at": "2026-12-31T14:59:30.836094+00:00"
+    "generated_at": "2027-01-01T11:38:11.851759+00:00"
 }

@@ -11,14 +11,14 @@
     "dynamic_safety_stock": 189,
     "safety_stock_difference": -16,
     "existing_reorder_points": 415,
-    "dynamic_reorder_points": 936,
-    "total_stock_shortfall": 376,
+    "dynamic_reorder_points": 928,
+    "total_stock_shortfall": 366,
     "out_of_stock_products": 1,
     "critical_products": 1,
     "high_risk_products": 2,
     "medium_risk_products": 4,
     "total_priority_alerts": 8,
     "stockout_date_predictions": 7,
-    "average_inventory_days": 6.34,
-    "generated_at": "2026-12-31T14:59:30.238636+00:00"
+    "average_inventory_days": 6.39,
+    "generated_at": "2027-01-01T11:38:10.927702+00:00"
 }
