@@ -4,7 +4,7 @@
 
 This portfolio project combines a simulated order stream, PostgreSQL inventory alerts and a Streamlit dashboard. It also evaluates delivery risk on historical DataCo orders and tests replenishment policies with synthetic demand.
 
-[Dashboard tour](#dashboard-tour) · [Architecture](docs/architecture/supply-chain-architecture.png) · [Run locally](#try-the-dashboard-locally) · [GitHub Actions](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml) · [Historical Streamlit app](https://wayiz-supply-chain-analytics.streamlit.app)
+[Dashboard tour](#dashboard-tour) · [Architecture](docs/architecture/supply-chain-architecture.png) · [Run locally](#try-the-dashboard-locally) · [GitHub Actions](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml)
 
 | Explore the project | Dashboard preview | Supporting analysis |
 |---|---|---|
