@@ -1,7 +1,7 @@
 
 # 📦 Supply Chain Analytics and Optimization
 
-[Historical Streamlit app](https://wayiz-supply-chain-analytics.streamlit.app) · [Supply Chain Control Tower V2](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2) · [Dashboard screenshots](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#dashboard-tour) · [Architecture diagram](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/blob/realtime-v2/docs/architecture/supply-chain-architecture.png) · [Pipeline runs](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml)
+[**Supply Chain Control Tower V2**](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2) · [Dashboard screenshots](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#dashboard-tour) · [Architecture diagram](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/blob/realtime-v2/docs/architecture/supply-chain-architecture.png) · [Pipeline runs](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml)
 
 An end-to-end data analytics project designed to analyze supply chain performance, identify logistics inefficiencies, forecast demand, and optimize inventory planning through data-driven decision-making.
 
@@ -270,12 +270,10 @@ GitHub: https://github.com/mohammedwayiz18-jpg
 ⭐ If you find this project useful, consider
 giving the repository a star.
 
-[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://wayiz-supply-chain-analytics.streamlit.app)
+[**View the V2 dashboard screenshots**](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#dashboard-tour)
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics)
 
-## Live Project Demo
+## Supply Chain Control Tower V2
 
-Explore the interactive Supply Chain Analytics and Optimization dashboard:
-
-https://wayiz-supply-chain-analytics.streamlit.app
+Explore [demand forecasting, inventory and procurement](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#dashboard-tour) or [run the full dashboard locally](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/realtime-v2#try-the-dashboard-locally).
