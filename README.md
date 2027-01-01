@@ -4,7 +4,15 @@
 
 This portfolio project combines a simulated order stream, PostgreSQL inventory alerts and a Streamlit dashboard. It also evaluates delivery risk on historical DataCo orders and tests replenishment policies with synthetic demand.
 
-[Forecast results](reports/forecast_evaluation/product_performance.csv) · [Purchase proposals](reports/procurement/proposed_purchase_orders.csv) · [Pipeline run](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/runs/52985475299) · [Historical analytics project](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/main)
+[Dashboard tour](#dashboard-tour) · [Architecture](docs/architecture/supply-chain-architecture.png) · [Run locally](#try-the-dashboard-locally) · [GitHub Actions](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/workflows/supply_chain_pipeline.yml) · [Historical Streamlit app](https://wayiz-supply-chain-analytics.streamlit.app)
+
+| Explore the project | Dashboard preview | Supporting analysis |
+|---|---|---|
+| Demand forecasting | [Forecast KPIs](docs/screenshots/demand.webp) | [Product-level forecast errors](reports/forecast_evaluation/product_performance.csv) |
+| Inventory planning | [Inventory KPIs](docs/screenshots/inventory.webp) | [Stockout scenarios](reports/simulation_optimization/stockout_predictions.csv) |
+| Procurement | [Purchase KPIs](docs/screenshots/procurement.webp) | [Proposed purchases](reports/procurement/proposed_purchase_orders.csv) |
+
+[Delivery risk ROC curve](reports/ml/roc_curve.png) · [Eight-stage pipeline run](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/actions/runs/52985475299) · [Historical analytics project](https://github.com/mohammedwayiz18-jpg/supply-chain-analytics/tree/main)
 
 ## What the analysis found
 
