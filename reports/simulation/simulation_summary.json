@@ -4,16 +4,16 @@
     "random_seed": 42,
     "total_products": 8,
     "total_records": 720,
-    "total_simulated_units": 9635,
-    "average_daily_units": 107.06,
+    "total_simulated_units": 9630,
+    "average_daily_units": 107.0,
     "training_days": 60,
     "testing_days": 30,
     "training_records": 480,
     "testing_records": 240,
-    "promotion_events": 58,
+    "promotion_events": 57,
     "highest_demand_product": "Running Shoes",
-    "highest_demand_units": 1968,
-    "start_date": "2026-10-03",
-    "end_date": "2026-12-31",
-    "generated_at": "2027-01-01T11:38:10.451255+00:00"
+    "highest_demand_units": 2013,
+    "start_date": "2026-10-04",
+    "end_date": "2027-01-01",
+    "generated_at": "2027-01-02T10:41:56.483122+00:00"
 }

@@ -1,9 +1,9 @@
 product_id,product_name,category,stock_quantity,average_daily_demand,demand_std_dev,lead_time_days,safety_stock,dynamic_safety_stock,reorder_point,dynamic_reorder_point,optimization_status,safety_stock_change,reorder_point_change,safety_stock_change_pct,reorder_point_change_pct,data_source
-P003,Running Shoes,Sports,107,21.8667,8.3856,7,30,37,60,191,Eligible,7,131,23.33,218.33,Synthetic Simulation
-P007,Bluetooth Speaker,Electronics,68,18.6778,5.7197,7,30,25,60,156,Eligible,-5,96,-16.67,160.0,Synthetic Simulation
-P006,Yoga Mat,Sports,181,17.5444,6.6013,5,40,25,80,113,Eligible,-15,33,-37.5,41.25,Synthetic Simulation
-P001,Wireless Headphones,Electronics,134,14.3,5.5958,7,30,25,60,126,Eligible,-5,66,-16.67,110.0,Synthetic Simulation
-P005,Smart Watch,Electronics,79,11.2444,5.4346,7,25,24,50,103,Eligible,-1,53,-4.0,106.0,Synthetic Simulation
-P002,Laptop Backpack,Accessories,90,9.8889,4.0901,5,25,16,50,66,Eligible,-9,16,-36.0,32.0,Synthetic Simulation
-P008,Study Desk,Furniture,3,7.4778,3.7182,10,10,20,25,95,Eligible,10,70,100.0,280.0,Synthetic Simulation
-P004,Office Chair,Furniture,0,6.0556,3.1777,10,15,17,30,78,Eligible,2,48,13.33,160.0,Synthetic Simulation
+P003,Running Shoes,Sports,107,22.3667,8.561,7,30,38,60,195,Eligible,8,135,26.67,225.0,Synthetic Simulation
+P007,Bluetooth Speaker,Electronics,68,18.9667,7.5423,7,30,33,60,166,Eligible,3,106,10.0,176.67,Synthetic Simulation
+P006,Yoga Mat,Sports,181,17.0,5.9322,5,40,22,80,107,Eligible,-18,27,-45.0,33.75,Synthetic Simulation
+P001,Wireless Headphones,Electronics,134,14.5111,5.8391,7,30,26,60,128,Eligible,-4,68,-13.33,113.33,Synthetic Simulation
+P005,Smart Watch,Electronics,79,11.4222,5.6129,7,25,25,50,105,Eligible,0,55,0.0,110.0,Synthetic Simulation
+P002,Laptop Backpack,Accessories,90,9.6556,4.5225,5,25,17,50,66,Eligible,-8,16,-32.0,32.0,Synthetic Simulation
+P008,Study Desk,Furniture,3,7.1,3.1872,10,10,17,25,88,Eligible,7,63,70.0,252.0,Synthetic Simulation
+P004,Office Chair,Furniture,0,5.9778,2.9375,10,15,16,30,76,Eligible,1,46,6.67,153.33,Synthetic Simulation

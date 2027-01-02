@@ -5,14 +5,14 @@
     "current_inventory_units": 662,
     "products_requiring_purchase": 5,
     "products_without_purchase": 3,
-    "recommended_purchase_units": 824,
-    "projected_inventory_units": 1486,
+    "recommended_purchase_units": 835,
+    "projected_inventory_units": 1497,
     "emergency_purchases": 1,
     "critical_purchases": 1,
-    "urgent_purchases": 2,
-    "standard_purchases": 1,
+    "urgent_purchases": 3,
+    "standard_purchases": 0,
     "monitoring_products": 3,
-    "inventory_increase_pct": 124.47,
+    "inventory_increase_pct": 126.13,
     "purchase_approval_status": "Simulation - Review Only",
-    "generated_at": "2027-01-01T11:38:11.382439+00:00"
+    "generated_at": "2027-01-02T10:41:57.374248+00:00"
 }
